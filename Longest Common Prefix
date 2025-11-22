@@ -1,0 +1,20 @@
+class Solution {
+public:
+    string longestCommonPrefix(vector<string>& strs) {
+     
+  string word1=strs[0];   int n=word1.size();
+  string word2=strs[1];    int m=word2.size();
+    string word3=strs[2];   int k=word3.size();
+
+    int stringSize = min(n, min(m, k));
+      string resalt="";
+    for(int i=0;i<stringSize;i++)
+{
+ if (word1[i] == word2[i] && word1[i] == word3[i])
+  resalt.push_back(word1[i]);
+ 
+}
+return resalt;
+  
+    }
+};
